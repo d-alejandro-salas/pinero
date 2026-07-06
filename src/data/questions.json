@@ -1,0 +1,129 @@
+﻿[{
+  "2": {
+    "eje": "Teoría de los incentivos",
+    "situacion": "Frase hipotética de Cayo Marcio (Coriolano): 'Si el Senado abre los graneros y distribuye el trigo gratis a la Plebe cada vez que rujan los estómagos, destruirá el motor de la República'. ¿Cuál es la justificación económica detrás de esta postura del personaje?",
+    "opciones": [
+      { "id": "A", "texto": "Que los subsidios universales rompen la estructura de incentivos, premiando la inacción y destruyendo el valor del mérito y de la producción real." },
+      { "id": "B", "texto": "Que el costo de oportunidad de transportar el grano desde los almacenes hasta el Foro Romano genera un déficit fiscal insostenible para los patricios." }
+    ],
+    "correcta": "A",
+    "fundamento": "Incentivos y riesgo moral. Marcio sostiene que regalar el grano desincentiva el trabajo y acostumbra al pueblo a depender de la beneficencia estatal."
+  },
+  "4": {
+    "eje": "Costo de oportunidad y pragmatismo",
+    "situacion": "Situación (Acto IV): Cayo Marcio es desterrado de Roma, camina hacia el territorio enemigo y se presenta en la casa de su archirrival, Tulo Aufidio. Los guardias se preparan para matarlo. Aufidio los frena, mira a Marcio y calcula sus opciones. ¿Qué principio económico aplica Aufidio al perdonarle la vida y aliarse con él?",
+    "opciones": [
+      { "id": "A", "texto": "Maximización del Valor Presente de Marcio: Aliarse con el mejor guerrero del mundo para destruir Roma ofrece un retorno futuro infinitamente mayor que el placer inmediato de la venganza." },
+      { "id": "B", "texto": "Ley de Rendimientos Decrecientes: Entiende que sus propios soldados ya alcanzaron su máxima productividad y necesita fusionar su empresa de manera altruista." }
+    ],
+    "correcta": "A",
+    "fundamento": "Racionalidad económica vs. Emoción. Aufidio actúa como un gerente calculador que prioriza el beneficio estratégico de una adquisición por sobre su orgullo personal."
+  },
+  "6": {
+    "eje": "Bienes de capital vs. Consumo",
+    "situacion": "Situación (Pastiche - Acto 0, Precuela): El pequeño Cayo Marcio y el pequeño Tulo Aufidio se pelean en el fango de la armería. Volumnia interrumpe el combate y le dice a su hijo que los plebeyos son ignorantes e inferiores. El armero, padre de Aufidio, interviene y le pregunta: '¿Por qué desprecia nuestro suelo, noble dama, si es de esta herrería de donde salen las herramientas que defienden sus tierras?'. ¿Qué respondería Volumnia desde una visión patricia de la economía?",
+    "opciones": [
+      { "id": "A", "texto": "Que el valor de la herrería reside únicamente en los operarios que ejecutan el trabajo manual de manera independiente." },
+      { "id": "B", "texto": "Que las herramientas son solo bienes de capital intermedios, y que el verdadero valor económico y social proviene del linaje y la dirección política que financia su producción." }
+    ],
+    "correcta": "B",
+    "fundamento": "Estructura de producción. Para la mentalidad patricia, el capital intelectual y el estatus político están por encima de la mano de obra básica."
+  },
+"8": {
+    "eje": "Gestión del riesgo e incertidumbre",
+    "situacion": "Durante sus primeros años en la isla, la planificación económica de Robinson Crusoe se basaba en una hipótesis matemática simple: la amenaza humana era igual a cero. Al asumir que se encontraba en una soledad absoluta, los recursos y el tiempo que Robinson destinaba a la defensa eran lógicamente tendientes a cero (restringidos apenas a protegerse de los animales salvajes). Bajo este escenario de paz y control total, todos sus incentivos estaban alineados hacia la inversión pacífica y productiva: expandir su agricultura, mejorar su casa de campo y acumular excedentes. Robinson operaba como un monopolio absoluto; era el 'Rey y Señor' indiscutido de su territorio.\n\nSin embargo, una mañana de caminata por la playa, una sola pisada fresca grabada en la arena cambia la ecuación en 180 grados. La hipótesis de la soledad se evapora instantáneamente. La lógica económica nos dice que si existe otra persona, existe la posibilidad de un enemigo; y si existe la posibilidad de un enemigo, la inversión en defensa debe pasar de cero a máxima prioridad de inmediato.\n\nEste fenómeno es el equivalente exacto a tener un negocio exitoso donde manejas el monopolio total de las ventas y, de la noche a la mañana, descubres que en la vereda de enfrente se está instalando una tienda que vende tu mismo producto. O, en el plano escolar, es el shock que sufre el 'alumno 10' —el favorito de los profesores que domina el aula sin esfuerzo— cuando un nuevo estudiante hiper-aplicado se transfiere al colegio. El entorno seguro se rompe y la competencia altera drásticamente la asignación de recursos.\n\nPara Robinson, este shock geopolítico destruye la ilusión de la propiedad absoluta y la seguridad jurídica. El miedo crudo a la expropiación (en su caso, literal: el riesgo de ser devorado por caníbales) paraliza sus proyectos de expansión. Crusoe deja de gastar tiempo en mejorar sus bienes de producción agrícola y comienza a invertir masivamente su escaso tiempo en gasto militar: levanta una segunda muralla fortificada, planta un bosque artificial espeso para camuflar su propiedad y distribuye armas cargadas en posiciones estratégicas. Al igual que la Roma de 'Coriolano', que solo valora a su héroe militar cuando el enemigo volsco golpea las puertas de la ciudad, Robinson comprende que la aparición de un competidor potencial obliga a desviar el capital del confort hacia la pura supervivencia.",
+    "pregunta": "Ante el shock geopolítico de la huella en la arena, ¿cuál de las siguientes afirmaciones describe mejor la nueva racionalidad económica de Robinson Crusoe?",
+    "opciones": [
+      { 
+        "id": "A", 
+        "texto": "Reasignar el tiempo de la agricultura hacia la fortificación militar es una decisión óptima porque la incertidumbre reduce drásticamente el valor esperado de la producción futura." 
+      },
+      { 
+        "id": "B", 
+        "texto": "Frenar la producción agrícola para construir murallas es una decisión ineficiente porque los gastos en seguridad no generan un retorno de capital físico ni riqueza real." 
+      }
+    ],
+    "correcta": "A",
+    "fundamento": "Ante la aparición del riesgo de expropiación, la prioridad número uno de cualquier agente económico es proteger sus activos. Desviar recursos hacia la defensa no es un desperdicio ineficiente, sino una acción racional para evitar la pérdida total del capital existente."
+},
+  "10": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: 'No te crié para que fueras feliz entre las sábanas, sino para que tu nombre fuera eterno en el mármol. Prefiero enterrar a todos mis hijos con honor que ver a uno solo envejecer en la comodidad del ocio'.",
+    "opciones": [
+      { "id": "A", "texto": "Virgilia" },
+      { "id": "B", "texto": "Volumnia" }
+    ],
+    "correcta": "B",
+    "fundamento": "Volumnia actúa como una 'gerente de marca' de su estirpe, priorizando el retorno de inversión en forma de fama y prestigio militar sobre el bienestar individual de su hijo."
+  },
+  "11": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: 'El Senado es como el vientre del cuerpo: parece que solo recibe y descansa, pero es el almacén que procesa la vida para enviarla después a través de la sangre hasta el dedo más pequeño de esta ciudad'.",
+    "opciones": [
+      { "id": "A", "texto": "Menenio Agripa" },
+      { "id": "B", "texto": "Sicinio Veluto" }
+    ],
+    "correcta": "A",
+    "fundamento": "A través de la 'Fábula del Estómago', Menenio justifica la jerarquía patricia como un centro de distribución necesario para el funcionamiento orgánico del Estado."
+  },
+  "14": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: 'No me importa si Roma gana o pierde una muralla; yo solo veo a un hombre que sangra. No hay medalla ni título que valga el riesgo de que el padre de mi hijo no cruce de nuevo ese umbral'.",
+    "opciones": [
+      { "id": "A", "texto": "Volumnia" },
+      { "id": "B", "texto": "Virgilia" }
+    ],
+    "correcta": "B",
+    "fundamento": "Virgilia representa la soberanía del individuo y la vida privada, rechazando participar en la 'economía de la gloria' que convierte las heridas en moneda de cambio político."
+  },
+  "16": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: 'Marcio es un dios de piedra que no sabe que el pueblo es un consumidor de palabras. Si no nos da el pan, debemos derribar su estatua antes de que su orgullo se convierta en nuestras cadenas'.",
+    "opciones": [
+      { "id": "A", "texto": "Los Tribunos (Sicinio/Bruto)" },
+      { "id": "B", "texto": "Tulo Aufidio" }
+    ],
+    "correcta": "A",
+    "fundamento": "Los tribunos manipulan el 'mercado político' reprogramando la memoria del pueblo para presentar el mérito de Marcio como una amenaza directa a sus subsidios."
+  },
+  "18": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: 'Desde niños, nuestras espadas cantaron la misma melodía. Eres el único yunque digno de mi martillo, y juro que el fango de este patio algún día se tragará todo tu oro romano'.",
+    "opciones": [
+      { "id": "A", "texto": "Tulo Aufidio" },
+      { "id": "B", "texto": "Junio Bruto" }
+    ],
+    "correcta": "A",
+    "fundamento": "En el Pastiche, Aufidio establece desde la infancia una rivalidad especular con Marcio, reconociendo en él a su única mitad y afilando su odio como una herramienta de identidad."
+  },
+  "20": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: 'La política es un teatro, hijo. Debes aprender a usar la lengua del mendigo para conservar el poder del guerrero. Si quieres el consulado, canjea tus cicatrices por los votos de la masa'.",
+    "opciones": [
+      { "id": "A", "texto": "Menenio Agripa" },
+      { "id": "B", "texto": "Volumnia" }
+    ],
+    "correcta": "B",
+    "fundamento": "Volumnia instruye a Marcio en la lógica del 'mercado del foro', instándolo a usar palabras falsas para gestionar su capital político, aunque esto degrade su orgullo meritocrático."
+  },
+  "22": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo?: '¿De qué sirve el honor si se escribe con la sangre de un hijo? Mi casa es mi huelga; no celebraré una victoria que me ha robado la paz del hogar'.",
+    "opciones": [
+      { "id": "A", "texto": "Virgilia" },
+      { "id": "B", "texto": "Valeria" }
+    ],
+    "correcta": "A",
+    "fundamento": "Su 'huelga del silencio' es una objeción de conciencia contra el monopolio afectivo del Estado y la familia sobre la vida de Marcio."
+  },
+  "12": {
+    "eje": "Análisis de citas",
+    "situacion": "¿Quién dijo (Pastiche)?: 'Asesiné a mi espejo y ahora el mundo está vacío. Tomaré Roma no por ambición, sino para que nadie se atreva a olvidar el nombre del hombre que yo mismo destruí'.",
+    "opciones": [
+      { "id": "A", "texto": "Tulo Aufidio" },
+      { "id": "B", "texto": "Menenio Agripa" }
+    ],
+    "correcta": "A",
+    "fundamento": "En el desenlace del pastiche, Aufidio experimenta un vacío existencial tras matar a Marcio, decidiendo tomar Roma para reivindicar la memoria de su rival frente a los políticos 'insectos'."
+  }
+}]

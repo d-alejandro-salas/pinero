@@ -1,0 +1,495 @@
+﻿// ==========================================
+// COMPONENTES GLOBALES Y DEL JUEGO
+// ==========================================
+
+// --- BOTONES GENÉRICOS ---
+.menu-btn {
+  background: $dark-red;
+  color: white;
+  border: 1px solid $blood-red;
+  padding: 20px;
+  font-size: 18px;
+  font-family: $font-spooky;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+
+  &:hover:not(:disabled) {
+    background: $blood-red;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 15px $blood-red;
+  }
+
+  &:disabled {
+    background: $disabled-grey;
+    border-color: #222;
+    color: #666;
+    cursor: not-allowed;
+  }
+}
+
+// ⛔ EL BOTÓN "BACK-BTN" FUE ERRADICADO DE LA EXISTENCIA ⛔
+
+.check-btn {
+  background: $blood-red;
+  color: white;
+  border: none;
+  padding: 1.5vh 3vw; 
+  font-size: clamp(16px, 2.5vh, 22px);
+  font-family: $font-spooky;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(138, 3, 3, 0.4);
+  transition: all 0.3s ease;
+  margin-top: 0.5vh;
+  margin-bottom: 2vh; 
+
+  &:hover:not(:disabled) {
+    background: lighten($blood-red, 10%);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(138, 3, 3, 0.7);
+  }
+
+  &:disabled {
+    background: $disabled-grey;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+}
+
+// --- JUEGO CRONOLOGÍA (ARRASTRABLES) ---
+.drag-item {
+  background: #000;
+  border: 2px dashed $blood-red;
+  padding: 0.5vh;
+  border-radius: 10px;
+  cursor: grab;
+  user-select: none;
+  width: clamp(120px, 20vw, 300px); 
+  height: clamp(120px, 25vh, 300px); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.8);
+
+  &:active {
+    cursor: grabbing;
+    opacity: 0.8;
+    border-style: solid;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px $blood-red;
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+    pointer-events: none;
+  }
+}
+
+// --- JUEGO TRIVIA (OPCIONES TEXTO) ---
+.trivia-options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 800px;
+  margin: 3vh auto; 
+  align-items: center;     
+  justify-content: center; 
+
+  @media (min-width: 768px) {
+    flex-direction: row; 
+    flex-wrap: wrap; 
+  }
+}
+
+.trivia-option {
+  background: #111;
+  border: 2px solid #333;
+  padding: 15px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: $text-light;
+  font-size: clamp(14px, 2vh, 18px);
+  transition: all 0.3s;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  
+  width: 100%; 
+  max-width: 450px; // Se achicó en el eje X para que no sean tan largas
+
+  @media (min-width: 768px) {
+    flex: 0 1 45%; // En PC ocupan el 45% del contenedor, quedando 2 por fila bien centradas
+    min-width: 250px; 
+  }
+  
+  &:hover {
+    border-color: $blood-red;
+    background: rgba(138, 3, 3, 0.1);
+    box-shadow: 0 0 10px rgba(138, 3, 3, 0.5);
+  }
+  
+  &.selected {
+    background: rgba(138, 3, 3, 0.3);
+    border-color: #ff7675;
+    box-shadow: 0 0 15px $blood-red;
+    transform: scale(1.02);
+  }
+
+  &-id {
+    font-size: 24px;
+    margin-right: 15px;
+    color: $blood-red;
+    transition: color 0.3s;
+  }
+  
+  &.selected &-id {
+    color: #ff7675;
+  }
+}
+
+// --- JUEGO 8 (IMÁGENES CLICKABLES) ---
+.image-option {
+  background: #000;
+  border: 4px solid #333;
+  border-radius: 12px;
+  padding: 1vh;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  width: clamp(150px, 35vw, 450px);
+  height: clamp(150px, 45vh, 450px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+
+  &:hover {
+    border-color: $blood-red;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(138, 3, 3, 0.4);
+  }
+
+  &.selected {
+    border-color: #ff7675;
+    background: rgba(138, 3, 3, 0.3);
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(138, 3, 3, 0.8), inset 0 0 15px $blood-red;
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+    pointer-events: none;
+  }
+}
+
+.zoom-icon-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0,0,0,0.7);
+  border: 1px solid #555;
+  color: white;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: zoom-in;
+  font-size: 18px;
+  transition: 0.2s;
+
+  &:hover {
+    background: $blood-red;
+    border-color: #ff7675;
+    transform: scale(1.2);
+  }
+}
+
+// ==========================================
+// ESTILOS DE JUEGOS (Game 8 & Generic Trivia)
+// ==========================================
+
+.game-title {
+  font-size: clamp(26px, 5vh, 50px);
+  color: $blood-red;
+  margin: 2vh 0;
+  font-family: $font-spooky;
+}
+
+.game-subtitle {
+  font-size: clamp(16px, 2.5vh, 22px);
+  color: $text-light;
+  margin-bottom: 2vh;
+}
+
+/* LA MAGIA DE LA ORDENADA: Contenedor para alinear opciones y botón en el eje X */
+.interaction-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center; // Centra verticalmente el contenido
+  gap: 4vw;
+  width: 100%;
+  flex-grow: 1;
+  padding: 2vh 0;
+}
+
+// --- ESPECÍFICOS DE GAME 8 (Imágenes Verdadero/Falso) ---
+.game8-images-wrapper {
+  display: flex;
+  gap: 3vw;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-option {
+  position: relative;
+  cursor: pointer;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: #111;
+  padding: 5px;
+  width: clamp(120px, 20vw, 300px); 
+  height: clamp(120px, 25vh, 300px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 4px;
+    pointer-events: none;
+  }
+
+  &.selected {
+    border-color: $blood-red;
+    box-shadow: 0 0 20px rgba(138, 3, 3, 0.8);
+    transform: scale(1.05);
+  }
+}
+
+.zoom-icon-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #444;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: zoom-in;
+  font-size: 16px;
+  transition: 0.2s;
+  
+  &:hover {
+    background: $blood-red;
+    transform: scale(1.1);
+  }
+}
+
+/* Zoom Overlay a Pantalla Completa */
+.zoom-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.95);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: zoom-out;
+  animation: fadeIn 0.3s ease;
+
+  img {
+    max-width: 95%;
+    max-height: 95%;
+    border: 2px solid $blood-red;
+    box-shadow: 0 0 40px rgba(138, 3, 3, 0.9);
+    border-radius: 8px;
+  }
+}
+
+
+// --- ESPECÍFICOS DE GENERIC QUESTION TRIVIA ---
+.generic-situation-box {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid $blood-red;
+  margin: 2vh 0;
+  text-align: left;
+  width: 100%;
+}
+
+.generic-situation-text {
+  font-size: clamp(16px, 2.5vh, 22px);
+  line-height: 1.5;
+  color: $text-light;
+}
+
+.trivia-options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vh;
+  width: 100%;
+  max-width: 600px;
+}
+
+.trivia-option {
+  background: #111;
+  border: 1px solid #333;
+  padding: 15px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  font-size: clamp(14px, 2vh, 18px);
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  .trivia-option-id {
+    color: $blood-red;
+    font-family: $font-spooky;
+    font-size: 1.2em;
+  }
+
+  &:hover {
+    background: #222;
+    border-color: #555;
+  }
+
+  &.selected {
+    background: rgba(138, 3, 3, 0.2);
+    border-color: $blood-red;
+    box-shadow: 0 0 15px rgba(138, 3, 3, 0.5);
+    transform: translateX(10px); // Pequeño efecto de selección
+  }
+}
+
+// --- MENSAJES Y TEXTOS ---
+.warning-msg {
+  color: #e67e22;
+  font-size: 1.2rem;
+  font-family: $font-main;
+}
+
+.win-msg {
+  color: $toxic-green;
+  font-size: 26px;
+  font-family: $font-spooky;
+  margin-top: 20px;
+  text-shadow: 0 0 10px $toxic-green;
+  animation: pulse-green 2s infinite;
+}
+
+.error-msg {
+  color: $blood-red;
+  font-size: 22px;
+  font-family: $font-spooky;
+  margin-top: 20px;
+  animation: shake 0.5s;
+}
+
+// --- VENTANAS MODALES ---
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000; 
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+  position: relative;
+  background: #111;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,1);
+  animation: slideUp 0.4s ease;
+
+  h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+  }
+  
+  p {
+    font-size: 20px;
+    color: $text-light;
+  }
+}
+
+.modal-win {
+  border: 2px solid $toxic-green;
+  box-shadow: 0 0 40px rgba(39, 174, 96, 0.3), inset 0 0 20px rgba(39, 174, 96, 0.1);
+  h2 { color: $toxic-green; text-shadow: 0 0 10px $toxic-green; }
+}
+
+.modal-error {
+  border: 2px solid $blood-red;
+  box-shadow: 0 0 40px rgba(138, 3, 3, 0.4), inset 0 0 20px rgba(138, 3, 3, 0.2);
+  h2 { color: $blood-red; text-shadow: 0 0 10px $blood-red; }
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  color: #777;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+  
+  &:hover {
+    color: white;
+    transform: scale(1.2) rotate(90deg);
+  }
+}
+
+// --- KEYFRAMES ---
+@keyframes pulse-green {
+  0% { text-shadow: 0 0 5px $toxic-green; }
+  50% { text-shadow: 0 0 20px $toxic-green; }
+  100% { text-shadow: 0 0 5px $toxic-green; }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}

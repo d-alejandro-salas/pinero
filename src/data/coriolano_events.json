@@ -1,0 +1,52 @@
+﻿[
+  {
+    "id": 1,
+    "event": "El armero y su pequeño hijo Tulo Aufidio son expulsados de Roma por un decreto del Senado antes de que empiece la guerra.",
+    "character_focus": "Tulo Aufidio y el Armero"
+  },
+  {
+    "id": 2,
+    "event": "Menenio Agripa calma a la multitud hambrienta contándoles la famosa 'Fábula del Estómago' para defender al Senado.",
+    "character_focus": "Menenio Agripa"
+  },
+  {
+    "id": 3,
+    "event": "Los tribunos Sicinio y Bruto convencen al pueblo de quitarle el voto a Coriolano porque su orgullo es una amenaza.",
+    "character_focus": "Los Tribunos (Sicinio y Bruto)"
+  },
+  {
+    "id": 4,
+    "event": "Volumnia le ruega y le enseña a su hijo Coriolano a fingir humildad ante el pueblo para poder ganar el consulado.",
+    "character_focus": "Volumnia"
+  },
+  {
+    "id": 5,
+    "event": "Luego de que echan a Coriolano, Volumnia e Virgilia se cruzan con los tribunos en la calle y los insultan con furia.",
+    "character_focus": "Volumnia y Virgilia"
+  },
+  {
+    "id": 6,
+    "event": "En el campamento enemigo, los criados se sorprenden al ver que su jefe Aufidio recibe al romano Coriolano como a un amigo.",
+    "character_focus": "Los Criados de Aufidio"
+  },
+  {
+    "id": 7,
+    "event": "Menenio intenta suplicarle a Coriolano que no destruya Roma, pero los guardias del campamento lo tratan mal y lo echan.",
+    "character_focus": "Menenio Agripa y los Centinelas"
+  },
+  {
+    "id": 8,
+    "event": "Volumnia lidera el ruego de las mujeres y logra que Coriolano firme la paz, salvando a Roma a último momento.",
+    "character_focus": "Volumnia y las Damas de Roma"
+  },
+  {
+    "id": 9,
+    "event": "Menenio convence al vencedor Aufidio de casarse con la viuda Virgilia y criar al hijo de Coriolano para asegurar la paz.",
+    "character_focus": "Menenio Agripa"
+  },
+  {
+    "id": 10,
+    "event": "Virgilia saca un cuchillo oculto, mata a Aufidio por venganza y luego se quita la vida.",
+    "character_focus": "Virgilia"
+  }
+]
